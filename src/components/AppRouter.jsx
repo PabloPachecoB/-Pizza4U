@@ -3,7 +3,7 @@ import { useApp } from '../context/AppContext';
 import { useAuth } from '../context/AuthContext';
 import WebsiteLayout from './website/WebsiteLayout';
 import AdminLayout from './admin/AdminLayout';
-import LoginForm from './auth/LoginForm';
+import LoginForm from '../auth/LoginForm';
 
 const AppRouter = () => {
   const { currentView, setCurrentView } = useApp();

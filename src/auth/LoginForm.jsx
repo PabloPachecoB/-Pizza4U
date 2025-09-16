@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { useAuth } from '../../context/AuthContext';
-import { Modal, Input, Button } from '../ui';
+import { useAuth } from '../context/AuthContext';
+import { Modal, Input, Button } from '../components/ui';
 
 const LoginForm = ({ onClose }) => {
   const { login, loading } = useAuth();

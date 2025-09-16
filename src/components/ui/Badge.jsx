@@ -27,3 +27,4 @@ const Badge = ({ children, variant = 'default', size = 'md' }) => {
     </span>
   );
 };
+export default Badge; // ← Esta línea debe existir
